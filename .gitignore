@@ -1,0 +1,33 @@
+# --------------------
+# 核心忽略项 (绝对不能上传)
+# --------------------
+node_modules/
+.env
+.npm/
+
+# --------------------
+# Hardhat 编译缓存 (这些是自动生成的，不要传)
+# --------------------
+artifacts/
+cache/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+deployments/localhost/
+
+# --------------------
+# 常用日志和系统垃圾
+# --------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# --------------------
+# 编辑器配置 (可选)
+# --------------------
+.idea/
+.vscode/
+*.swp
